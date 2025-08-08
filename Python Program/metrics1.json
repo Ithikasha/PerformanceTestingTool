@@ -1,0 +1,125 @@
+[
+  {
+    "name": "https://www.tommyjohn.com/collections/sale-mens-womens",
+    "entryType": "navigation",
+    "startTime": 0,
+    "duration": 4173.100000023842,
+    "initiatorType": "navigation",
+    "deliveryType": "",
+    "nextHopProtocol": "h3",
+    "renderBlockingStatus": "non-blocking",
+    "workerStart": 0,
+    "redirectStart": 0,
+    "redirectEnd": 0,
+    "fetchStart": 10.600000023841858,
+    "domainLookupStart": 10.600000023841858,
+    "domainLookupEnd": 10.600000023841858,
+    "connectStart": 10.600000023841858,
+    "secureConnectionStart": 10.600000023841858,
+    "connectEnd": 10.600000023841858,
+    "requestStart": 12.700000047683716,
+    "responseStart": 29.899999976158142,
+    "firstInterimResponseStart": 29.899999976158142,
+    "finalResponseHeadersStart": 1101.8999999761581,
+    "responseEnd": 1248.2000000476837,
+    "transferSize": 105128,
+    "encodedBodySize": 104828,
+    "decodedBodySize": 830788,
+    "responseStatus": 200,
+    "serverTiming": [
+      {
+        "name": "processing",
+        "duration": 911,
+        "description": "gc:118"
+      },
+      {
+        "name": "db",
+        "duration": 239,
+        "description": ""
+      },
+      {
+        "name": "db_async",
+        "duration": 47.953,
+        "description": ""
+      },
+      {
+        "name": "render",
+        "duration": 522,
+        "description": ""
+      },
+      {
+        "name": "asn",
+        "duration": 0,
+        "description": "24309"
+      },
+      {
+        "name": "edge",
+        "duration": 0,
+        "description": "MAA"
+      },
+      {
+        "name": "country",
+        "duration": 0,
+        "description": "IN"
+      },
+      {
+        "name": "theme",
+        "duration": 0,
+        "description": "143279357997"
+      },
+      {
+        "name": "pageType",
+        "duration": 0,
+        "description": "collection"
+      },
+      {
+        "name": "servedBy",
+        "duration": 0,
+        "description": "rxn9"
+      },
+      {
+        "name": "requestID",
+        "duration": 0,
+        "description": "a509eb68-6b39-465b-b78f-5b77140b991a-1754636957"
+      },
+      {
+        "name": "_y",
+        "duration": 0,
+        "description": "51239eb2-f892-4b79-a6b7-8f811a613282"
+      },
+      {
+        "name": "_s",
+        "duration": 0,
+        "description": "2cf539b5-9f29-4467-8474-39af788cd6e8"
+      },
+      {
+        "name": "cfRequestDuration",
+        "duration": 1016.000032,
+        "description": ""
+      },
+      {
+        "name": "ipv6",
+        "duration": 0,
+        "description": ""
+      },
+      {
+        "name": "cfExtPri",
+        "duration": 0,
+        "description": ""
+      }
+    ],
+    "unloadEventStart": 1141.1000000238419,
+    "unloadEventEnd": 1141.1000000238419,
+    "domInteractive": 1502.1000000238419,
+    "domContentLoadedEventStart": 1820.5,
+    "domContentLoadedEventEnd": 1824.3000000715256,
+    "domComplete": 4166.800000071526,
+    "loadEventStart": 4167,
+    "loadEventEnd": 4173.100000023842,
+    "type": "navigate",
+    "redirectCount": 0,
+    "activationStart": 0,
+    "criticalCHRestart": 0,
+    "notRestoredReasons": null
+  }
+]

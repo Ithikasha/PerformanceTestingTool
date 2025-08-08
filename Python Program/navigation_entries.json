@@ -1,0 +1,125 @@
+[
+  {
+    "name": "https://www.tommyjohn.com/collections/mens-all",
+    "entryType": "navigation",
+    "startTime": 0,
+    "duration": 3398.0999999046326,
+    "initiatorType": "navigation",
+    "deliveryType": "",
+    "nextHopProtocol": "h3",
+    "renderBlockingStatus": "non-blocking",
+    "workerStart": 0,
+    "redirectStart": 0,
+    "redirectEnd": 0,
+    "fetchStart": 3.6999999284744263,
+    "domainLookupStart": 3.6999999284744263,
+    "domainLookupEnd": 3.6999999284744263,
+    "connectStart": 3.6999999284744263,
+    "secureConnectionStart": 3.6999999284744263,
+    "connectEnd": 3.6999999284744263,
+    "requestStart": 5.199999928474426,
+    "responseStart": 72.39999997615814,
+    "firstInterimResponseStart": 72.39999997615814,
+    "finalResponseHeadersStart": 886.5,
+    "responseEnd": 1020.0999999046326,
+    "transferSize": 82678,
+    "encodedBodySize": 82378,
+    "decodedBodySize": 640544,
+    "responseStatus": 200,
+    "serverTiming": [
+      {
+        "name": "processing",
+        "duration": 747,
+        "description": "gc:77"
+      },
+      {
+        "name": "db",
+        "duration": 195,
+        "description": ""
+      },
+      {
+        "name": "db_async",
+        "duration": 26.193,
+        "description": ""
+      },
+      {
+        "name": "render",
+        "duration": 472,
+        "description": ""
+      },
+      {
+        "name": "asn",
+        "duration": 0,
+        "description": "24309"
+      },
+      {
+        "name": "edge",
+        "duration": 0,
+        "description": "MAA"
+      },
+      {
+        "name": "country",
+        "duration": 0,
+        "description": "IN"
+      },
+      {
+        "name": "theme",
+        "duration": 0,
+        "description": "143279357997"
+      },
+      {
+        "name": "pageType",
+        "duration": 0,
+        "description": "collection"
+      },
+      {
+        "name": "servedBy",
+        "duration": 0,
+        "description": "wvhc"
+      },
+      {
+        "name": "requestID",
+        "duration": 0,
+        "description": "1a2e15a1-36fe-44f8-8af1-eff891228322-1754637209"
+      },
+      {
+        "name": "_y",
+        "duration": 0,
+        "description": "549de4d7-dc71-4ccb-94e5-7d611a71a6b3"
+      },
+      {
+        "name": "_s",
+        "duration": 0,
+        "description": "1fbbf413-93ef-4036-891f-b83afad31f8f"
+      },
+      {
+        "name": "cfRequestDuration",
+        "duration": 825.000048,
+        "description": ""
+      },
+      {
+        "name": "ipv6",
+        "duration": 0,
+        "description": ""
+      },
+      {
+        "name": "cfExtPri",
+        "duration": 0,
+        "description": ""
+      }
+    ],
+    "unloadEventStart": 928.2999999523163,
+    "unloadEventEnd": 928.2999999523163,
+    "domInteractive": 1090.5,
+    "domContentLoadedEventStart": 1242.3999999761581,
+    "domContentLoadedEventEnd": 1243.1999999284744,
+    "domComplete": 3393.5999999046326,
+    "loadEventStart": 3393.5999999046326,
+    "loadEventEnd": 3398.0999999046326,
+    "type": "navigate",
+    "redirectCount": 0,
+    "activationStart": 0,
+    "criticalCHRestart": 0,
+    "notRestoredReasons": null
+  }
+]
